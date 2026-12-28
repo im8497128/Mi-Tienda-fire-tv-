@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ivan Tech | Fire TV Stick y Echo Dot</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#inicio">Luis Mateo Tech</a>
+    <nav>
+      <a href="#productos">Productos</a>
+      <a href="#pedido">Mi pedido (<span id="contador">0</span>)</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="portada">
+      <div>
+        <h1>Tu casa te escucha y tu TV hace más</h1>
+        <p>Vendemos Fire TV Stick y bocinas Echo Dot. Elige tu equipo y haz el pedido por WhatsApp.</p>
+        <a class="boton" href="#productos">Ver productos</a>
+      </div>
+      <div class="anillo" aria-hidden="true"></div>
+    </section>
+
+    <section id="productos">
+      <h2>Productos</h2>
+      <div id="lista" class="productos"></div>
+    </section>
+
+    <section id="pedido">
+      <h2>Mi pedido</h2>
+      <ul id="carrito"></ul>
+      <p id="total"></p>
+      <label for="nombre">Tu nombre</label>
+      <input id="nombre" type="text" placeholder="Escribe tu nombre">
+      <button class="boton" id="enviar">Pedir por WhatsApp</button>
+      <p id="aviso" role="alert"></p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>WhatsApp: <a href="https://wa.me/18095906397" target="_blank">809-590-6397</a></p>
+      <p>También puedes encontrarnos en Facebook Marketplace. Escríbenos para consultar disponibilidad y entrega.</p>
+    </section>
+  </main>
+
+  <footer>Ivan Tech es un vendedor independiente, no afiliado a Amazon.</footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+:root {
+  --noche: #101c3d;
+  --azul: #2457ff;
+  --cian: #2ee6e0;
+  --fondo: #f3f6fc;
+  --blanco: #ffffff;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Sora', Arial, sans-serif; background: var(--fondo); color: var(--noche); line-height: 1.6; }
+
+header { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding: 18px 6%; background: var(--noche); }
+header a { color: var(--blanco); text-decoration: none; margin-right: 16px; }
+.logo { font-weight: 800; font-size: 1.3rem; }
+
+section { padding: 50px 6%; }
+h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.15; margin-bottom: 16px; }
+h2 { margin-bottom: 20px; }
+
+.portada { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; background: var(--noche); color: var(--blanco); }
+.portada > div:first-child { flex: 1 1 300px; max-width: 600px; }
+.portada p { margin-bottom: 24px; }
+
+/* Anillo de luz inspirado en las bocinas inteligentes */
+.anillo { width: 240px; height: 240px; margin: auto; border-radius: 50%; border: 14px solid var(--azul); border-top-color: var(--cian); box-shadow: 0 0 50px var(--azul); animation: girar 6s linear infinite; }
+@keyframes girar { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .anillo { animation: none; } html { scroll-behavior: auto; } }
+
+.boton { display: inline-block; background: var(--cian); color: var(--noche); border: 0; border-radius: 30px; padding: 12px 24px; font: 600 1rem 'Sora', sans-serif; text-decoration: none; cursor: pointer; }
+.boton:hover { filter: brightness(1.1); }
+
+.productos { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
+.producto { background: var(--blanco); padding: 20px; border-radius: 16px; display: flex; flex-direction: column; gap: 10px; }
+.producto img { width: 100%; height: 260px; object-fit: contain; background: var(--fondo); border-radius: 10px; }
+.producto .boton { margin-top: auto; }
+.precio { font-weight: 800; color: var(--azul); }
+
+#carrito { list-style: none; margin-bottom: 10px; }
+#carrito li { display: flex; justify-content: space-between; gap: 10px; max-width: 500px; padding: 8px 0; border-bottom: 1px solid #ccd5ea; }
+#carrito button { background: none; border: 0; color: var(--azul); cursor: pointer; }
+label { display: block; margin-top: 14px; }
+input { display: block; width: 100%; max-width: 360px; padding: 10px; margin-bottom: 14px; font: inherit; }
+
+footer { text-align: center; padding: 24px; background: var(--noche); color: var(--blanco); font-size: .85rem; }
